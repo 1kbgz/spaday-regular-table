@@ -13,7 +13,7 @@ authors = [
 description = "regular-table for spaday"
 readme = "README.md"
 license = { text = "Apache-2.0" }
-version = "0.3.0"
+version = "0.4.0"
 requires-python = ">=3.11"
 keywords = ["spaday", "regular-table", "data grid", "virtual scrolling", "data tables"]
 
@@ -81,7 +81,7 @@ Repository = "https://github.com/1kbgz/spaday-regular-table"
 Homepage = "https://github.com/1kbgz/spaday-regular-table"
 
 [tool.bumpversion]
-current_version = "0.3.0"
+current_version = "0.4.0"
 commit = true
 tag = true
 commit_args = "-s"

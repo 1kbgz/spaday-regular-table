@@ -7,7 +7,7 @@ from spaday.component import Child
 
 from .components import SpadayRegularTable
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 
 class RegularTable(SpadayRegularTable):
